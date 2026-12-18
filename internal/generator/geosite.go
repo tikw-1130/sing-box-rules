@@ -90,7 +90,7 @@ func parseGeosite(payload []byte) (map[string][]geosite.Item, error) {
 			domainMap[code+"@"+attribute] = dedupeGeositeItems(attributeItems)
 		}
 	}
-	applyCNSupplement(domainMap) //临时给上游打补丁-raceflower修改
+	applyCNSupplement(domainMap) //临时给上游打补丁，解决谷歌商店下载问题-Raceflower修改
 
 	return domainMap, nil
 }
