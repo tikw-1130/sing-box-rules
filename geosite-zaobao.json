@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "zaobao.com",
+        "zaobao.com.sg",
+        "zaobao.sg"
+      ],
+      "domain_suffix": [
+        ".zaobao.com",
+        ".zaobao.com.sg",
+        ".zaobao.sg"
+      ]
+    }
+  ]
+}
