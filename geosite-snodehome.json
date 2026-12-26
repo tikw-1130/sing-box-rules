@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "snodehome.cn",
+        "snodehome.com",
+        "szbdyd.com"
+      ],
+      "domain_suffix": [
+        ".snodehome.cn",
+        ".snodehome.com",
+        ".szbdyd.com"
+      ]
+    }
+  ]
+}

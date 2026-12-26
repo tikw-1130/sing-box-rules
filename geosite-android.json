@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "android.com",
+        "androidify.com",
+        "android.googlesource.com"
+      ],
+      "domain_suffix": [
+        ".android",
+        ".android.com",
+        ".androidify.com"
+      ]
+    }
+  ]
+}
