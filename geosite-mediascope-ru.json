@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "mediascope.net",
+        "tns-counter.ru"
+      ],
+      "domain_suffix": [
+        ".mediascope.net",
+        ".tns-counter.ru"
+      ]
+    }
+  ]
+}
